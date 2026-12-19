@@ -1,0 +1,9 @@
+data/
+__pycache__/
+.DS_Store
+catboost_info/
+graphify-out/
+*.log
+*.pt
+*.npy
+*.joblib

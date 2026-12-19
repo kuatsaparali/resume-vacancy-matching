@@ -1,0 +1,46 @@
+{
+  "config": {
+    "model_name": "intfloat/multilingual-e5-base",
+    "q_len": 192,
+    "d_len": 256,
+    "batch_size": 32,
+    "epochs": 1,
+    "lr": 2e-05,
+    "warmup": 0.06,
+    "temperature": 0.05,
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 0.7316842078677324,
+      "ndcg@10": 0.6937662589989065,
+      "recall@10": 0.739,
+      "seniority_err@10": 0.015499603174603175
+    }
+  ],
+  "before": {
+    "val": {
+      "ndcg@10": 0.5062795366107371,
+      "recall@10": 0.666,
+      "seniority_err@10": 0.2457797619047619
+    },
+    "test": {
+      "ndcg@10": 0.5272962032307364,
+      "recall@10": 0.708,
+      "seniority_err@10": 0.20653333333333332
+    }
+  },
+  "after": {
+    "val": {
+      "ndcg@10": 0.6937662589989065,
+      "recall@10": 0.739,
+      "seniority_err@10": 0.015499603174603175
+    },
+    "test": {
+      "ndcg@10": 0.7291943366119584,
+      "recall@10": 0.748,
+      "seniority_err@10": 0.02035436507936508
+    }
+  }
+}

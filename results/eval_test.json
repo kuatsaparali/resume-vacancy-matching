@@ -1,0 +1,12 @@
+{
+  "tfidf": {
+    "ndcg@10": 0.45081170777201696,
+    "recall@10": 0.677,
+    "seniority_err@10": 0.2067345238095238
+  },
+  "intfloat/multilingual-e5-base": {
+    "ndcg@10": 0.5171194715657754,
+    "recall@10": 0.701,
+    "seniority_err@10": 0.21386666666666668
+  }
+}
